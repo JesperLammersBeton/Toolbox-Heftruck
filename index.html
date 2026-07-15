@@ -523,7 +523,7 @@ function submitToolbox() {
   const comments=document.getElementById("emp_comments").value.trim();
   const timestamp=new Date().toLocaleString("nl-NL");
   const logData={time:timestamp,location:dept,worker:name,function:func,language:currentLang.toUpperCase(),toolbox_subject:"Heftruck",comments:comments};
-  const webAppUrl="https://script.google.com/macros/s/AKfycbypjgO9Y8AG4O6lPJ_tm2pMPK1R1L5B_6LoNQrfW04AJqyJBZqh65-oT4b1T1zHqmL8/exec";
+  const webAppUrl="https://script.google.com/macros/s/AKfycbwh-v0tNGoGaApp67ck25m6_j-kskRMwDHw8H61lgqKVbXndcAzkNO_M_B7OYK2Dht0/exec";
   fetch(webAppUrl,{method:"POST",mode:"no-cors",headers:{"Content-Type":"application/json"},body:JSON.stringify(logData)})
   .then(()=>showConfirmation(name,func,dept,timestamp))
   .catch(()=>showConfirmation(name,func,dept,timestamp));
